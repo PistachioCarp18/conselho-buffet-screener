@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+data/
+reports/
+src/
+squad/
+tests/
+docs/
+requirements.txt
+AGENTS.md
+README.md
+.git/
