@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dossiê institucional Conselho Buffet Screener — Varredura fundamentalista determinística Top 7 × 7 Categorias (ADR-001).">
+  <meta name="color-scheme" content="light dark">
+  <title>Conselho Buffet Screener — Dossiê Top 7 × 7</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('cb_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">CB</span>
+        <div class="brand-text">
+          <span class="brand-title">Conselho Buffet</span>
+          <span class="brand-subtitle">Institutional Screener · Top 7 × 7</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#top7">Top 7×7</a>
+        <a href="#macro">Macro &amp; Curvas</a>
+        <a href="#cio">Risco &amp; CIO</a>
+        <a href="#redteam">Red Team</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#metodologia">Metodologia</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="date-pill" id="header-date" aria-label="Data-base da varredura">—</span>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Alternar tema claro e escuro"
+          aria-pressed="false"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-label" id="theme-label">Tema</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="container main-content">
+    <!-- 1. HERO / BLUF EXECUTIVO -->
+    <section class="hero-section" id="bluf" aria-labelledby="hero-title">
+      <div class="hero-top">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Dossiê Quantitativo &amp; Fundamentalista · ADR-001</span>
+            <span class="data-mode-badge" id="data-mode-badge" hidden>Modo Demonstração</span>
+          </div>
+          <h1 id="hero-title" class="hero-title">Conselho Buffet Screener — Top 7 × 7 Categorias</h1>
+          <p class="hero-meta">
+            Data-base: <strong class="mono" id="bluf-date">—</strong>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            PTAX: <strong class="mono" id="bluf-ptax">—</strong>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            Atualizado UTC: <span class="mono" id="bluf-utc">—</span>
+          </p>
+        </div>
+
+        <div class="verdict-card" aria-label="Veredito do Comitê CIO">
+          <span class="verdict-label">Veredito CIO</span>
+          <div class="verdict-value" id="cio-veredito">—</div>
+          <span class="verdict-sub">Protocolo HITL · Deliberação Humana Obrigatória</span>
+        </div>
+      </div>
+
+      <!-- 6 Main KPIs -->
+      <div class="kpi-grid" id="hero-kpis" aria-label="Indicadores principais"></div>
+
+      <!-- Fiduciary HITL Notice -->
+      <aside class="hitl-banner" role="note">
+        <span class="hitl-tag">GOVERNANÇA HITL</span>
+        <p id="hitl-summary">
+          Todos os cálculos de valuation, curvas ETTJ, filtros forenses e alocação de risco são executados de forma determinística em Python (ADR-001). Decisões de alocação exigem validação humana independente.
+        </p>
+      </aside>
+    </section>
+
+    <!-- 2. TOP 7 POR CATEGORIA (FOCO PRINCIPAL) -->
+    <section class="section" id="top7" aria-labelledby="top7-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">01 · Seleção Fundamentalista</span>
+          <h2 id="top7-heading" class="section-title">Top 7 por Categoria</h2>
+          <p class="section-lead">Explore os 7 melhores ativos de cada uma das 7 classes ou abra a matriz consolidada de 49 ativos.</p>
+        </div>
+        <button
+          type="button"
+          id="btn-overview-7x7"
+          class="btn-secondary"
+          aria-pressed="false"
+        >
+          Visão Geral 7×7 (49 ativos)
+        </button>
+      </div>
+
+      <!-- Scrollable Category Chips with Snap -->
+      <div class="chip-rail-wrap">
+        <div class="chip-rail" id="category-tabs" role="tablist" aria-label="Categorias do Top 7"></div>
+      </div>
+
+      <!-- Single Category Panel -->
+      <div id="category-panel" class="category-panel" role="tabpanel" aria-live="polite"></div>
+
+      <!-- 7x7 Overview Matrix Panel -->
+      <div id="overview-panel" class="overview-panel" hidden aria-live="polite"></div>
+    </section>
+
+    <!-- 3. MACRO & CURVAS -->
+    <section class="section" id="macro" aria-labelledby="macro-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">02 · Top-Down &amp; Taxa Livre de Risco</span>
+          <h2 id="macro-heading" class="section-title">Regime Macro &amp; Curvas de Juros</h2>
+          <p class="section-lead">Estrutura a Termo da Taxa de Juros (Svensson DU/252), curva soberana norte-americana, inflação implícita (BEIR) e regra de Taylor.</p>
+        </div>
+      </div>
+
+      <div class="macro-regime-grid" id="macro-regime-cards"></div>
+
+      <div class="charts-grid">
+        <article class="card chart-card">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">Curva ETTJ Brasil — Svensson (DU/252)</h3>
+              <p class="card-sub">Taxa Nominal (Pré) vs. Taxa Real (NTN-B IPCA+) em % a.a.</p>
+            </div>
+            <div class="chart-legend" aria-label="Legenda da curva Brasil">
+              <span class="legend-item"><i class="dot dot-emerald"></i>Nominal</span>
+              <span class="legend-item"><i class="dot dot-gold"></i>Real</span>
+            </div>
+          </div>
+          <div class="svg-chart-wrap" id="chart-svensson" role="img" aria-label="Gráfico interativo da curva Svensson nominal e real do Brasil"></div>
+        </article>
+
+        <article class="card chart-card">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">US Treasury Yield Curve (1M – 30Y)</h3>
+              <p class="card-sub">Curva soberana dos EUA em % a.a. (benchmark global livre de risco)</p>
+            </div>
+            <div class="chart-legend" aria-label="Legenda da curva EUA">
+              <span class="legend-item"><i class="dot dot-slate"></i>US Treasury</span>
+            </div>
+          </div>
+          <div class="svg-chart-wrap" id="chart-us-curve" role="img" aria-label="Gráfico interativo da curva de juros do Tesouro Americano"></div>
+        </article>
+      </div>
+
+      <div class="macro-metrics-grid" id="macro-beir-taylor"></div>
+    </section>
+
+    <!-- 4. RISCO & ALOCAÇÃO CIO -->
+    <section class="section" id="cio" aria-labelledby="cio-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">03 · Governança de Portfólio</span>
+          <h2 id="cio-heading" class="section-title">Risco, Pirâmide SCQA &amp; Alocação CIO</h2>
+          <p class="section-lead">Síntese executiva (Pirâmide de Minto), Teste de Sangue de recuperação (Underwater Duration) e orçamento de risco Euler RRC.</p>
+        </div>
+      </div>
+
+      <!-- SCQA Cards -->
+      <div class="scqa-grid" id="cio-scqa"></div>
+
+      <!-- Blood Test & Risk Budget Chart -->
+      <div class="cio-analytics-grid">
+        <article class="card" id="blood-test-card"></article>
+
+        <article class="card chart-card">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">Peso de Capital vs. Contribuição de Risco (Euler RRC)</h3>
+              <p class="card-sub">Comparativo percentual por frente de alocação</p>
+            </div>
+            <div class="chart-legend">
+              <span class="legend-item"><i class="dot dot-emerald"></i>Peso %</span>
+              <span class="legend-item"><i class="dot dot-gold"></i>Euler RRC %</span>
+            </div>
+          </div>
+          <div class="svg-chart-wrap" id="chart-fronts-rrc" role="img" aria-label="Gráfico comparativo entre peso de capital e contribuição de risco Euler RRC por categoria"></div>
+        </article>
+      </div>
+
+      <!-- Filterable CIO Allocation Table -->
+      <div class="card table-card">
+        <div class="table-toolbar">
+          <div>
+            <h3 class="card-title">Carteira Consolidada CIO</h3>
+            <p class="card-sub" id="alloc-count-label">Carregando posições...</p>
+          </div>
+          <div class="toolbar-controls">
+            <label class="sr-only" for="alloc-category-filter">Filtrar carteira por categoria</label>
+            <select id="alloc-category-filter" class="control-select">
+              <option value="all">Todas as categorias</option>
+            </select>
+            <label class="sr-only" for="alloc-search">Buscar ticker na carteira</label>
+            <input id="alloc-search" type="search" class="control-input" placeholder="Buscar ticker..." autocomplete="off">
+          </div>
+        </div>
+
+        <div class="responsive-table-wrap">
+          <table class="data-table" id="alloc-table">
+            <thead>
+              <tr>
+                <th>Ticker</th>
+                <th>Categoria</th>
+                <th>Moeda</th>
+                <th class="num">Preço</th>
+                <th class="num">Peso (%)</th>
+                <th class="num">Euler RRC (%)</th>
+                <th class="num">DY Líq. (%)</th>
+              </tr>
+            </thead>
+            <tbody id="alloc-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RED TEAM FORENSE -->
+    <section class="section" id="redteam" aria-labelledby="redteam-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">04 · Auditoria &amp; Proteção de Capital</span>
+          <h2 id="redteam-heading" class="section-title">Red Team Forense — Ativos Vetados</h2>
+          <p class="section-lead">Ativos bloqueados pelos filtros determinísticos de insolvência, manipulação contábil, alavancagem excessiva ou armadilha de valor.</p>
+        </div>
+      </div>
+
+      <div class="card table-card">
+        <div class="table-toolbar">
+          <div>
+            <h3 class="card-title">Registro de Vetos Forenses</h3>
+            <p class="card-sub" id="vetoed-count-label">—</p>
+          </div>
+          <div class="toolbar-controls">
+            <label class="sr-only" for="vetoed-category-filter">Filtrar vetados por categoria</label>
+            <select id="vetoed-category-filter" class="control-select">
+              <option value="all">Todas as categorias</option>
+            </select>
+            <label class="sr-only" for="vetoed-search">Buscar ticker vetado</label>
+            <input id="vetoed-search" type="search" class="control-input" placeholder="Buscar ticker vetado..." autocomplete="off">
+          </div>
+        </div>
+
+        <div class="responsive-table-wrap">
+          <table class="data-table" id="vetoed-table">
+            <thead>
+              <tr>
+                <th>Ticker</th>
+                <th>Categoria</th>
+                <th>Status</th>
+                <th class="num">Preço Ref.</th>
+                <th>Motivos Forenses do Veto</th>
+              </tr>
+            </thead>
+            <tbody id="vetoed-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SIMULADOR DE APORTE -->
+    <section class="section" id="simulador" aria-labelledby="sim-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">05 · Execução Prática</span>
+          <h2 id="sim-heading" class="section-title">Simulador de Aporte Proporcional</h2>
+          <p class="section-lead">Distribua um aporte em Reais pela carteira CIO com conversão automática via PTAX, cálculo de cotas inteiras e renda líquida anual/mensal estimada.</p>
+        </div>
+      </div>
+
+      <div class="card simulator-card">
+        <div class="sim-controls-row">
+          <div class="sim-input-group">
+            <label for="sim-amount" class="field-label">Valor do Aporte (R$)</label>
+            <div class="currency-input-wrap">
+              <span class="currency-prefix" aria-hidden="true">R$</span>
+              <input
+                id="sim-amount"
+                type="number"
+                inputmode="decimal"
+                min="500"
+                step="500"
+                value="50000"
+                class="control-input mono sim-number-input"
+              >
+            </div>
+          </div>
+
+          <div class="sim-presets" role="group" aria-label="Atalhos de valor de aporte">
+            <button type="button" class="preset-btn" data-amount="10000">R$ 10 mil</button>
+            <button type="button" class="preset-btn" data-amount="50000">R$ 50 mil</button>
+            <button type="button" class="preset-btn" data-amount="100000">R$ 100 mil</button>
+            <button type="button" class="preset-btn" data-amount="250000">R$ 250 mil</button>
+          </div>
+        </div>
+
+        <div class="sim-summary-grid" id="sim-summary" aria-live="polite"></div>
+
+        <div class="responsive-table-wrap">
+          <table class="data-table" id="sim-table">
+            <thead>
+              <tr>
+                <th>Ticker</th>
+                <th>Categoria</th>
+                <th class="num">Peso Alvo</th>
+                <th class="num">Preço Unit. (R$)</th>
+                <th class="num">Qtd. Inteira</th>
+                <th class="num">Valor Alocado (R$)</th>
+                <th class="num">Renda Líq./Ano (R$)</th>
+              </tr>
+            </thead>
+            <tbody id="sim-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. METODOLOGIA ADR-001, FONTES E DISCLAIMER -->
+    <section class="section" id="metodologia" aria-labelledby="metodologia-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">06 · Transparência &amp; Conformidade</span>
+          <h2 id="metodologia-heading" class="section-title">Metodologia ADR-001, Fontes Gratuitas &amp; Disclaimer</h2>
+        </div>
+      </div>
+
+      <div class="methodology-grid">
+        <article class="card">
+          <h3 class="card-title">Arquitetura Determinística (ADR-001)</h3>
+          <ul class="method-list">
+            <li><strong>Separação Cálculo vs. Narrativa:</strong> Todo valuation (DCF, Gordon, P/VP ajustado, spreads sobre NTN-B), curvas ETTJ Svensson e matriz de covariância (Ledoit-Wolf) são computados em Python determinístico, sem alucinação de LLM.</li>
+            <li><strong>Filtro Forense Red Team:</strong> Ativos com sinais de manipulação contábil, distress financeiro (Altman Z), alavancagem excessiva ou vacância crônica são vetados antes da etapa de otimização CIO.</li>
+            <li><strong>Orçamento de Risco Euler RRC:</strong> A carteira equilibra contribuições marginais de risco entre as 7 frentes e valida o Teste de Sangue (<em>Underwater Duration</em> ≤ 24 meses).</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3 class="card-title">Fontes Públicas &amp; Gratuitas (Custo R$ 0)</h3>
+          <div class="sources-list" id="sources-list"></div>
+        </article>
+      </div>
+
+      <footer class="disclaimer-box" role="contentinfo">
+        <h3>Disclaimer Fiduciário</h3>
+        <p id="disclaimer-text">—</p>
+        <p class="footer-credit">Conselho Buffet Screener · Padrão Institucional Top 7 × 7 · Interface Estática Zero-CDN</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Shared floating tooltip for interactive SVG charts -->
+  <div id="chart-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
+
+  <!-- Data scripts: real sweep.js first, sample fallback only if window.SWEEP_DATA is undefined -->
+  <script src="data/sweep.js"></script>
+  <script src="data/sweep.sample.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

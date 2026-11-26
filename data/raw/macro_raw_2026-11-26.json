@@ -1,0 +1,869 @@
+{
+  "fetched_at": "2026-11-26T14:15:53.587210+00:00",
+  "bcb_sgs": {
+    "selic_meta": {
+      "sgs_code": 432,
+      "date": "09/12/2026",
+      "value": 13.75,
+      "prev_value": 13.75,
+      "source": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/5?formato=json"
+    },
+    "selic_efetiva": {
+      "sgs_code": 1178,
+      "date": "18/11/2026",
+      "value": 13.65,
+      "prev_value": 13.65,
+      "source": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1178/dados/ultimos/5?formato=json"
+    },
+    "ipca_12m": {
+      "sgs_code": 13522,
+      "date": "01/10/2026",
+      "value": 4.63,
+      "prev_value": 4.58,
+      "source": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/5?formato=json"
+    },
+    "usd_brl_ptax": {
+      "sgs_code": 1,
+      "date": "25/11/2026",
+      "value": 5.8825,
+      "prev_value": 5.8573,
+      "source": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/5?formato=json"
+    },
+    "cdi_anual": {
+      "sgs_code": 4389,
+      "date": "18/11/2026",
+      "value": 13.65,
+      "prev_value": 13.65,
+      "source": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/5?formato=json"
+    }
+  },
+  "bcb_focus": {
+    "reference_date": "2026-11-19",
+    "expectations": {
+      "Câmbio": {
+        "2026": 5.65,
+        "2027": 5.5247,
+        "2028": 5.6
+      },
+      "IPCA": {
+        "2026": 5.1822,
+        "2027": 5.2044,
+        "2028": 4.065
+      }
+    },
+    "source": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=120&$orderby=Data%20desc&$format=json"
+  },
+  "tesouro_direto": {
+    "base_date": "2026-11-19",
+    "total_bonds_on_date": 58,
+    "ipca_plus_bonds": [
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2029-05-15",
+        "maturity_years_du252": 2.486,
+        "taxa_compra_pct": 7.46,
+        "taxa_venda_pct": 7.58,
+        "taxa_mid_pct": 7.52,
+        "pu_base": 3990.87
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2032-08-15",
+        "maturity_years_du252": 5.7385,
+        "taxa_compra_pct": 7.82,
+        "taxa_venda_pct": 7.94,
+        "taxa_mid_pct": 7.88,
+        "pu_base": 3088.81
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2035-05-15",
+        "maturity_years_du252": 8.4846,
+        "taxa_compra_pct": 7.86,
+        "taxa_venda_pct": 7.98,
+        "taxa_mid_pct": 7.92,
+        "pu_base": 2500.95
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2040-08-15",
+        "maturity_years_du252": 13.7385,
+        "taxa_compra_pct": 7.54,
+        "taxa_venda_pct": 7.66,
+        "taxa_mid_pct": 7.6,
+        "pu_base": 1742.56
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2045-05-15",
+        "maturity_years_du252": 18.486,
+        "taxa_compra_pct": 7.55,
+        "taxa_venda_pct": 7.67,
+        "taxa_mid_pct": 7.61,
+        "pu_base": 1228.74
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2050-08-15",
+        "maturity_years_du252": 23.7372,
+        "taxa_compra_pct": 7.56,
+        "taxa_venda_pct": 7.68,
+        "taxa_mid_pct": 7.62,
+        "pu_base": 833.74
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2030-08-15",
+        "maturity_years_du252": 3.7372,
+        "taxa_compra_pct": 7.65,
+        "taxa_venda_pct": 7.77,
+        "taxa_mid_pct": 7.71,
+        "pu_base": 4598.01
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2032-08-15",
+        "maturity_years_du252": 5.7385,
+        "taxa_compra_pct": 7.77,
+        "taxa_venda_pct": 7.89,
+        "taxa_mid_pct": 7.83,
+        "pu_base": 4461.14
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2035-05-15",
+        "maturity_years_du252": 8.4846,
+        "taxa_compra_pct": 7.81,
+        "taxa_venda_pct": 7.93,
+        "taxa_mid_pct": 7.87,
+        "pu_base": 4248.81
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2037-05-15",
+        "maturity_years_du252": 10.486,
+        "taxa_compra_pct": 7.72,
+        "taxa_venda_pct": 7.84,
+        "taxa_mid_pct": 7.78,
+        "pu_base": 4192.37
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2040-08-15",
+        "maturity_years_du252": 13.7385,
+        "taxa_compra_pct": 7.59,
+        "taxa_venda_pct": 7.71,
+        "taxa_mid_pct": 7.65,
+        "pu_base": 4198.31
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2045-05-15",
+        "maturity_years_du252": 18.486,
+        "taxa_compra_pct": 7.59,
+        "taxa_venda_pct": 7.71,
+        "taxa_mid_pct": 7.65,
+        "pu_base": 4020.53
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2050-08-15",
+        "maturity_years_du252": 23.7372,
+        "taxa_compra_pct": 7.59,
+        "taxa_venda_pct": 7.71,
+        "taxa_mid_pct": 7.65,
+        "pu_base": 4005.96
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2055-05-15",
+        "maturity_years_du252": 28.4846,
+        "taxa_compra_pct": 7.58,
+        "taxa_venda_pct": 7.7,
+        "taxa_mid_pct": 7.64,
+        "pu_base": 3889.0
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2060-08-15",
+        "maturity_years_du252": 33.7385,
+        "taxa_compra_pct": 7.58,
+        "taxa_venda_pct": 7.7,
+        "taxa_mid_pct": 7.64,
+        "pu_base": 3917.97
+      }
+    ],
+    "prefixado_bonds": [
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2027-01-01",
+        "maturity_years_du252": 0.1177,
+        "taxa_compra_pct": 13.56,
+        "taxa_venda_pct": 13.68,
+        "taxa_mid_pct": 13.62,
+        "pu_base": 985.35
+      },
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2028-01-01",
+        "maturity_years_du252": 1.117,
+        "taxa_compra_pct": 14.47,
+        "taxa_venda_pct": 14.59,
+        "taxa_mid_pct": 14.53,
+        "pu_base": 859.57
+      },
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2029-01-01",
+        "maturity_years_du252": 2.1191,
+        "taxa_compra_pct": 15.04,
+        "taxa_venda_pct": 15.16,
+        "taxa_mid_pct": 15.1,
+        "pu_base": 743.97
+      },
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2031-01-01",
+        "maturity_years_du252": 4.1177,
+        "taxa_compra_pct": 15.35,
+        "taxa_venda_pct": 15.47,
+        "taxa_mid_pct": 15.41,
+        "pu_base": 555.79
+      },
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2032-01-01",
+        "maturity_years_du252": 5.117,
+        "taxa_compra_pct": 15.43,
+        "taxa_venda_pct": 15.55,
+        "taxa_mid_pct": 15.49,
+        "pu_base": 479.64
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2027-01-01",
+        "maturity_years_du252": 0.1177,
+        "taxa_compra_pct": 13.61,
+        "taxa_venda_pct": 13.73,
+        "taxa_mid_pct": 13.67,
+        "pu_base": 1033.39
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2029-01-01",
+        "maturity_years_du252": 2.1191,
+        "taxa_compra_pct": 14.95,
+        "taxa_venda_pct": 15.07,
+        "taxa_mid_pct": 15.01,
+        "pu_base": 955.17
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2031-01-01",
+        "maturity_years_du252": 4.1177,
+        "taxa_compra_pct": 15.34,
+        "taxa_venda_pct": 15.46,
+        "taxa_mid_pct": 15.4,
+        "pu_base": 886.56
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2033-01-01",
+        "maturity_years_du252": 6.1191,
+        "taxa_compra_pct": 15.47,
+        "taxa_venda_pct": 15.59,
+        "taxa_mid_pct": 15.53,
+        "pu_base": 834.63
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2035-01-01",
+        "maturity_years_du252": 8.1177,
+        "taxa_compra_pct": 15.46,
+        "taxa_venda_pct": 15.58,
+        "taxa_mid_pct": 15.52,
+        "pu_base": 799.48
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2037-01-01",
+        "maturity_years_du252": 10.1191,
+        "taxa_compra_pct": 15.36,
+        "taxa_venda_pct": 15.48,
+        "taxa_mid_pct": 15.42,
+        "pu_base": 776.29
+      }
+    ],
+    "all_bonds": [
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2030-12-15",
+        "maturity_years_du252": 4.0712,
+        "taxa_compra_pct": 7.31,
+        "taxa_venda_pct": 7.43,
+        "taxa_mid_pct": 7.37,
+        "pu_base": 3378.62
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2031-12-15",
+        "maturity_years_du252": 5.0705,
+        "taxa_compra_pct": 7.45,
+        "taxa_venda_pct": 7.57,
+        "taxa_mid_pct": 7.51,
+        "pu_base": 3975.04
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2032-12-15",
+        "maturity_years_du252": 6.0726,
+        "taxa_compra_pct": 7.64,
+        "taxa_venda_pct": 7.76,
+        "taxa_mid_pct": 7.7,
+        "pu_base": 3674.53
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2033-12-15",
+        "maturity_years_du252": 7.0719,
+        "taxa_compra_pct": 7.73,
+        "taxa_venda_pct": 7.85,
+        "taxa_mid_pct": 7.79,
+        "pu_base": 3398.9
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2034-12-15",
+        "maturity_years_du252": 8.0712,
+        "taxa_compra_pct": 7.78,
+        "taxa_venda_pct": 7.9,
+        "taxa_mid_pct": 7.84,
+        "pu_base": 3144.43
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2035-12-15",
+        "maturity_years_du252": 9.0705,
+        "taxa_compra_pct": 7.81,
+        "taxa_venda_pct": 7.93,
+        "taxa_mid_pct": 7.87,
+        "pu_base": 2909.94
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2036-12-15",
+        "maturity_years_du252": 10.0726,
+        "taxa_compra_pct": 7.81,
+        "taxa_venda_pct": 7.93,
+        "taxa_mid_pct": 7.87,
+        "pu_base": 2697.2
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2037-12-15",
+        "maturity_years_du252": 11.0719,
+        "taxa_compra_pct": 7.8,
+        "taxa_venda_pct": 7.92,
+        "taxa_mid_pct": 7.86,
+        "pu_base": 2502.15
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2038-12-15",
+        "maturity_years_du252": 12.0712,
+        "taxa_compra_pct": 7.76,
+        "taxa_venda_pct": 7.88,
+        "taxa_mid_pct": 7.82,
+        "pu_base": 2328.14
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2039-12-15",
+        "maturity_years_du252": 13.0705,
+        "taxa_compra_pct": 7.71,
+        "taxa_venda_pct": 7.83,
+        "taxa_mid_pct": 7.77,
+        "pu_base": 2169.87
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2040-12-15",
+        "maturity_years_du252": 14.0726,
+        "taxa_compra_pct": 7.66,
+        "taxa_venda_pct": 7.78,
+        "taxa_mid_pct": 7.72,
+        "pu_base": 2023.74
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2041-12-15",
+        "maturity_years_du252": 15.0719,
+        "taxa_compra_pct": 7.61,
+        "taxa_venda_pct": 7.73,
+        "taxa_mid_pct": 7.67,
+        "pu_base": 1889.13
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2042-12-15",
+        "maturity_years_du252": 16.0712,
+        "taxa_compra_pct": 7.58,
+        "taxa_venda_pct": 7.7,
+        "taxa_mid_pct": 7.64,
+        "pu_base": 1760.75
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2043-12-15",
+        "maturity_years_du252": 17.0705,
+        "taxa_compra_pct": 7.56,
+        "taxa_venda_pct": 7.68,
+        "taxa_mid_pct": 7.62,
+        "pu_base": 1639.66
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2044-12-15",
+        "maturity_years_du252": 18.0726,
+        "taxa_compra_pct": 7.55,
+        "taxa_venda_pct": 7.67,
+        "taxa_mid_pct": 7.61,
+        "pu_base": 1525.41
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2045-12-15",
+        "maturity_years_du252": 19.0719,
+        "taxa_compra_pct": 7.55,
+        "taxa_venda_pct": 7.67,
+        "taxa_mid_pct": 7.61,
+        "pu_base": 1417.34
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2046-12-15",
+        "maturity_years_du252": 20.0712,
+        "taxa_compra_pct": 7.55,
+        "taxa_venda_pct": 7.67,
+        "taxa_mid_pct": 7.61,
+        "pu_base": 1317.02
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2047-12-15",
+        "maturity_years_du252": 21.0705,
+        "taxa_compra_pct": 7.55,
+        "taxa_venda_pct": 7.67,
+        "taxa_mid_pct": 7.61,
+        "pu_base": 1223.91
+      },
+      {
+        "tipo": "Tesouro Educa+",
+        "vencimento": "2048-12-15",
+        "maturity_years_du252": 22.0726,
+        "taxa_compra_pct": 7.55,
+        "taxa_venda_pct": 7.67,
+        "taxa_mid_pct": 7.61,
+        "pu_base": 1137.38
+      },
+      {
+        "tipo": "Tesouro IGPM+ com Juros Semestrais",
+        "vencimento": "2031-01-01",
+        "maturity_years_du252": 4.1177,
+        "taxa_compra_pct": 7.63,
+        "taxa_venda_pct": 7.75,
+        "taxa_mid_pct": 7.69,
+        "pu_base": 8089.65
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2029-05-15",
+        "maturity_years_du252": 2.486,
+        "taxa_compra_pct": 7.46,
+        "taxa_venda_pct": 7.58,
+        "taxa_mid_pct": 7.52,
+        "pu_base": 3990.87
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2032-08-15",
+        "maturity_years_du252": 5.7385,
+        "taxa_compra_pct": 7.82,
+        "taxa_venda_pct": 7.94,
+        "taxa_mid_pct": 7.88,
+        "pu_base": 3088.81
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2035-05-15",
+        "maturity_years_du252": 8.4846,
+        "taxa_compra_pct": 7.86,
+        "taxa_venda_pct": 7.98,
+        "taxa_mid_pct": 7.92,
+        "pu_base": 2500.95
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2040-08-15",
+        "maturity_years_du252": 13.7385,
+        "taxa_compra_pct": 7.54,
+        "taxa_venda_pct": 7.66,
+        "taxa_mid_pct": 7.6,
+        "pu_base": 1742.56
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2045-05-15",
+        "maturity_years_du252": 18.486,
+        "taxa_compra_pct": 7.55,
+        "taxa_venda_pct": 7.67,
+        "taxa_mid_pct": 7.61,
+        "pu_base": 1228.74
+      },
+      {
+        "tipo": "Tesouro IPCA+",
+        "vencimento": "2050-08-15",
+        "maturity_years_du252": 23.7372,
+        "taxa_compra_pct": 7.56,
+        "taxa_venda_pct": 7.68,
+        "taxa_mid_pct": 7.62,
+        "pu_base": 833.74
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2030-08-15",
+        "maturity_years_du252": 3.7372,
+        "taxa_compra_pct": 7.65,
+        "taxa_venda_pct": 7.77,
+        "taxa_mid_pct": 7.71,
+        "pu_base": 4598.01
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2032-08-15",
+        "maturity_years_du252": 5.7385,
+        "taxa_compra_pct": 7.77,
+        "taxa_venda_pct": 7.89,
+        "taxa_mid_pct": 7.83,
+        "pu_base": 4461.14
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2035-05-15",
+        "maturity_years_du252": 8.4846,
+        "taxa_compra_pct": 7.81,
+        "taxa_venda_pct": 7.93,
+        "taxa_mid_pct": 7.87,
+        "pu_base": 4248.81
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2037-05-15",
+        "maturity_years_du252": 10.486,
+        "taxa_compra_pct": 7.72,
+        "taxa_venda_pct": 7.84,
+        "taxa_mid_pct": 7.78,
+        "pu_base": 4192.37
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2040-08-15",
+        "maturity_years_du252": 13.7385,
+        "taxa_compra_pct": 7.59,
+        "taxa_venda_pct": 7.71,
+        "taxa_mid_pct": 7.65,
+        "pu_base": 4198.31
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2045-05-15",
+        "maturity_years_du252": 18.486,
+        "taxa_compra_pct": 7.59,
+        "taxa_venda_pct": 7.71,
+        "taxa_mid_pct": 7.65,
+        "pu_base": 4020.53
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2050-08-15",
+        "maturity_years_du252": 23.7372,
+        "taxa_compra_pct": 7.59,
+        "taxa_venda_pct": 7.71,
+        "taxa_mid_pct": 7.65,
+        "pu_base": 4005.96
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2055-05-15",
+        "maturity_years_du252": 28.4846,
+        "taxa_compra_pct": 7.58,
+        "taxa_venda_pct": 7.7,
+        "taxa_mid_pct": 7.64,
+        "pu_base": 3889.0
+      },
+      {
+        "tipo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2060-08-15",
+        "maturity_years_du252": 33.7385,
+        "taxa_compra_pct": 7.58,
+        "taxa_venda_pct": 7.7,
+        "taxa_mid_pct": 7.64,
+        "pu_base": 3917.97
+      },
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2027-01-01",
+        "maturity_years_du252": 0.1177,
+        "taxa_compra_pct": 13.56,
+        "taxa_venda_pct": 13.68,
+        "taxa_mid_pct": 13.62,
+        "pu_base": 985.35
+      },
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2028-01-01",
+        "maturity_years_du252": 1.117,
+        "taxa_compra_pct": 14.47,
+        "taxa_venda_pct": 14.59,
+        "taxa_mid_pct": 14.53,
+        "pu_base": 859.57
+      },
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2029-01-01",
+        "maturity_years_du252": 2.1191,
+        "taxa_compra_pct": 15.04,
+        "taxa_venda_pct": 15.16,
+        "taxa_mid_pct": 15.1,
+        "pu_base": 743.97
+      },
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2031-01-01",
+        "maturity_years_du252": 4.1177,
+        "taxa_compra_pct": 15.35,
+        "taxa_venda_pct": 15.47,
+        "taxa_mid_pct": 15.41,
+        "pu_base": 555.79
+      },
+      {
+        "tipo": "Tesouro Prefixado",
+        "vencimento": "2032-01-01",
+        "maturity_years_du252": 5.117,
+        "taxa_compra_pct": 15.43,
+        "taxa_venda_pct": 15.55,
+        "taxa_mid_pct": 15.49,
+        "pu_base": 479.64
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2027-01-01",
+        "maturity_years_du252": 0.1177,
+        "taxa_compra_pct": 13.61,
+        "taxa_venda_pct": 13.73,
+        "taxa_mid_pct": 13.67,
+        "pu_base": 1033.39
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2029-01-01",
+        "maturity_years_du252": 2.1191,
+        "taxa_compra_pct": 14.95,
+        "taxa_venda_pct": 15.07,
+        "taxa_mid_pct": 15.01,
+        "pu_base": 955.17
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2031-01-01",
+        "maturity_years_du252": 4.1177,
+        "taxa_compra_pct": 15.34,
+        "taxa_venda_pct": 15.46,
+        "taxa_mid_pct": 15.4,
+        "pu_base": 886.56
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2033-01-01",
+        "maturity_years_du252": 6.1191,
+        "taxa_compra_pct": 15.47,
+        "taxa_venda_pct": 15.59,
+        "taxa_mid_pct": 15.53,
+        "pu_base": 834.63
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2035-01-01",
+        "maturity_years_du252": 8.1177,
+        "taxa_compra_pct": 15.46,
+        "taxa_venda_pct": 15.58,
+        "taxa_mid_pct": 15.52,
+        "pu_base": 799.48
+      },
+      {
+        "tipo": "Tesouro Prefixado com Juros Semestrais",
+        "vencimento": "2037-01-01",
+        "maturity_years_du252": 10.1191,
+        "taxa_compra_pct": 15.36,
+        "taxa_venda_pct": 15.48,
+        "taxa_mid_pct": 15.42,
+        "pu_base": 776.29
+      },
+      {
+        "tipo": "Tesouro Renda+ Aposentadoria Extra",
+        "vencimento": "2049-12-15",
+        "maturity_years_du252": 23.0719,
+        "taxa_compra_pct": 7.64,
+        "taxa_venda_pct": 7.76,
+        "taxa_mid_pct": 7.7,
+        "pu_base": 1974.09
+      },
+      {
+        "tipo": "Tesouro Renda+ Aposentadoria Extra",
+        "vencimento": "2054-12-15",
+        "maturity_years_du252": 28.0712,
+        "taxa_compra_pct": 7.59,
+        "taxa_venda_pct": 7.71,
+        "taxa_mid_pct": 7.65,
+        "pu_base": 1371.54
+      },
+      {
+        "tipo": "Tesouro Renda+ Aposentadoria Extra",
+        "vencimento": "2059-12-15",
+        "maturity_years_du252": 33.0705,
+        "taxa_compra_pct": 7.55,
+        "taxa_venda_pct": 7.67,
+        "taxa_mid_pct": 7.61,
+        "pu_base": 955.43
+      },
+      {
+        "tipo": "Tesouro Renda+ Aposentadoria Extra",
+        "vencimento": "2064-12-15",
+        "maturity_years_du252": 38.0726,
+        "taxa_compra_pct": 7.55,
+        "taxa_venda_pct": 7.67,
+        "taxa_mid_pct": 7.61,
+        "pu_base": 661.86
+      },
+      {
+        "tipo": "Tesouro Renda+ Aposentadoria Extra",
+        "vencimento": "2069-12-15",
+        "maturity_years_du252": 43.0719,
+        "taxa_compra_pct": 7.54,
+        "taxa_venda_pct": 7.66,
+        "taxa_mid_pct": 7.6,
+        "pu_base": 459.72
+      },
+      {
+        "tipo": "Tesouro Renda+ Aposentadoria Extra",
+        "vencimento": "2074-12-15",
+        "maturity_years_du252": 48.0712,
+        "taxa_compra_pct": 7.54,
+        "taxa_venda_pct": 7.66,
+        "taxa_mid_pct": 7.6,
+        "pu_base": 318.55
+      },
+      {
+        "tipo": "Tesouro Renda+ Aposentadoria Extra",
+        "vencimento": "2079-12-15",
+        "maturity_years_du252": 53.0705,
+        "taxa_compra_pct": 7.54,
+        "taxa_venda_pct": 7.66,
+        "taxa_mid_pct": 7.6,
+        "pu_base": 220.71
+      },
+      {
+        "tipo": "Tesouro Renda+ Aposentadoria Extra",
+        "vencimento": "2084-12-15",
+        "maturity_years_du252": 58.0726,
+        "taxa_compra_pct": 7.54,
+        "taxa_venda_pct": 7.66,
+        "taxa_mid_pct": 7.6,
+        "pu_base": 152.95
+      },
+      {
+        "tipo": "Tesouro Selic",
+        "vencimento": "2027-03-01",
+        "maturity_years_du252": 0.2793,
+        "taxa_compra_pct": 0.03,
+        "taxa_venda_pct": 0.04,
+        "taxa_mid_pct": 0.035,
+        "pu_base": 20332.84
+      },
+      {
+        "tipo": "Tesouro Selic",
+        "vencimento": "2028-03-01",
+        "maturity_years_du252": 1.2813,
+        "taxa_compra_pct": 0.04,
+        "taxa_venda_pct": 0.05,
+        "taxa_mid_pct": 0.045,
+        "pu_base": 20323.1
+      },
+      {
+        "tipo": "Tesouro Selic",
+        "vencimento": "2029-03-01",
+        "maturity_years_du252": 2.2806,
+        "taxa_compra_pct": 0.05,
+        "taxa_venda_pct": 0.06,
+        "taxa_mid_pct": 0.055,
+        "pu_base": 20305.65
+      },
+      {
+        "tipo": "Tesouro Selic",
+        "vencimento": "2031-03-01",
+        "maturity_years_du252": 4.2793,
+        "taxa_compra_pct": 0.11,
+        "taxa_venda_pct": 0.12,
+        "taxa_mid_pct": 0.115,
+        "pu_base": 20232.91
+      }
+    ],
+    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv"
+  },
+  "us_rates": {
+    "us_treasury_curve": {
+      "date": "11/25/2026",
+      "1M": 4.27,
+      "3M": 4.34,
+      "6M": 4.44,
+      "1Y": 4.56,
+      "2Y": 4.61,
+      "5Y": 4.65,
+      "10Y": 4.85,
+      "20Y": 5.28,
+      "30Y": 5.24,
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    "fed_funds_effr": {
+      "date": "2026-11-24",
+      "effr_pct": 3.88,
+      "target_low_pct": 3.75,
+      "target_high_pct": 4.0,
+      "source": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/3.json"
+    }
+  },
+  "us_inflation_bls": {
+    "source": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+    "cpi_headline_yoy_pct": {
+      "latest_period": "2026-M10",
+      "yoy_pct": 3.91,
+      "prev_1m_yoy_pct": 3.74,
+      "prev_2m_yoy_pct": 3.4,
+      "ceding_2_cycles": false
+    },
+    "cpi_core_yoy_pct": {
+      "latest_period": "2026-M10",
+      "yoy_pct": 2.76,
+      "prev_1m_yoy_pct": 2.56,
+      "prev_2m_yoy_pct": 2.45,
+      "ceding_2_cycles": false
+    },
+    "cpi_sticky_services_yoy_pct": {
+      "latest_period": "2026-M10",
+      "yoy_pct": 3.46,
+      "prev_1m_yoy_pct": 3.15,
+      "prev_2m_yoy_pct": 3.01,
+      "ceding_2_cycles": false
+    }
+  }
+}

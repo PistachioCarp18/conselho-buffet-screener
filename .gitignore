@@ -1,0 +1,25 @@
+# Python Virtual Environment & Cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & Environment Variables
+.env
+.env.*
+!.env.example
+
+# Raw Temporary API Payloads & Cache
+data/raw/*.tmp.json
+data/raw/cache/
+*.log
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

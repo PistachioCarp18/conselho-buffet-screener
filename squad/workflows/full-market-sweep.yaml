@@ -1,0 +1,81 @@
+workflow:
+  id: full-market-sweep
+  name: Varredura Fundamentalista Completa Conselho Buffet (ADR-001 + APIs Gratuitas)
+  version: 1.0.0
+  type: hybrid-parallel
+  description: >-
+    Pipeline deterministico ponta a ponta: Ingestao de APIs Gratuitas (R$ 0) -> Leitura Macro Top-Down e ETTJ Svensson ->
+    3 Varreduras em Paralelo (FIIs B3, Acoes/ETFs B3, Acoes/ETFs EUA) -> Red Teaming Forense -> Consolidacao CIO (Euler,
+    Ledoit-Wolf, CVaR, Teste de Sangue, Site HTML, Obsidian MD e Excel XLSX) -> Gate HITL.
+  flow_diagram: |
+    flowchart TD
+      A[Quant Data Worker: Ingestao APIs Gratuitas] --> B[Macro Top-Down Analyst: Svensson ETTJ + BEIR]
+      B --> C1[FIIs BR Specialist: Tijolo e Papel]
+      B --> C2[Equities & ETFs BR Specialist: FCFF + Bazin + Graham]
+      B --> C3[Equities & ETFs US Specialist: Moat + Fair Value + 30% WHT]
+      C1 --> D[Forensic Red Team Auditor: Expurgo de Vetados]
+      C2 --> D
+      C3 --> D
+      D --> E[CIO Buffet Chief: Euler RRC + Teste de Sangue + HTML/MD/XLSX]
+      E --> F[Gate HITL: Aprovacao Fiduciaria Humana]
+  sequence:
+    - step: 1
+      id: raw-api-ingestion
+      name: "Ingestao de APIs Publicas Gratuitas (BCB, Tesouro, CVM, Fundamentus, SEC EDGAR, US Treasury, BLS, yfinance)"
+      agent: quant-data-worker
+      task: collect-macro-and-curves.md
+      creates: raw_market_bundle_json
+    - step: 2
+      id: macro-topdown-ettj
+      name: "Diagnostico Macro Top-Down, Ajuste de Svensson (DU/252) e Extracao de BEIR"
+      agent: macro-topdown-analyst
+      task: collect-macro-and-curves.md
+      requires: raw_market_bundle_json
+      creates: macro_curves_json
+    - step: 3
+      id: sweep-fiis-br
+      name: "Varredura Fundamentalista Frente 1: FIIs Brasileiros (Tijolo e Papel)"
+      parallel_group: asset_class_sweeps
+      agent: fiis-br-specialist
+      task: screen-fiis-br.md
+      requires: macro_curves_json
+      creates: fiis_br_candidates_json
+    - step: 4
+      id: sweep-equities-etfs-br
+      name: "Varredura Fundamentalista Frente 2: Acoes e ETFs da B3 (CCR, PMF, Bazin, Graham, FCFF)"
+      parallel_group: asset_class_sweeps
+      agent: equities-etfs-br-specialist
+      task: screen-equities-etfs-br.md
+      requires: macro_curves_json
+      creates: equities_etfs_br_candidates_json
+    - step: 5
+      id: sweep-equities-etfs-us
+      name: "Varredura Fundamentalista Frente 3: Acoes e ETFs Americanos (Moat, SEC XBRL, Fair Value, 30% WHT)"
+      parallel_group: asset_class_sweeps
+      agent: equities-etfs-us-specialist
+      task: screen-equities-etfs-us.md
+      requires: macro_curves_json
+      creates: equities_etfs_us_candidates_json
+    - step: 6
+      id: forensic-red-team
+      name: "Auditoria Forense Red Team (Risco Sacado, Value Traps, CRIs Estressados e Veto Formal)"
+      agent: forensic-red-team-auditor
+      task: run-forensic-red-team.md
+      requires: all_asset_class_sweeps
+      creates: forensic_audit_json
+    - step: 7
+      id: cio-verdict-and-exports
+      name: "Parecer Final CIO (Ledoit-Wolf, Euler RRC, CVaR, Teste de Sangue, Site HTML, Obsidian MD e Excel) + Gate HITL"
+      agent: cio-buffet-chief
+      task: consolidate-cio-dossier.md
+      requires: forensic_audit_json
+      creates: cio_final_dossier_bundle
+  handoff_prompts:
+    quant-data-worker_to_macro-topdown-analyst: >-
+      Payloads brutos persistidos em data/raw/ com timestamp auditado. Ajuste a curva de Svensson e emita o custo de oportunidade soberano BR/US.
+    macro-topdown-analyst_to_specialists: >-
+      Diretriz Top-Down e taxas reais da NTN-B longa / US Treasury 10Y publicadas em macro_curves_json. Executem as 3 frentes de valuation.
+    specialists_to_forensic-red-team-auditor: >-
+      Candidatos pre-selecionados nas 3 frentes prontos. Aplique o protocolo adversarial de Risco Sacado, CCR < 0.60, LTV/ICSD e FCF Payout.
+    forensic-red-team-auditor_to_cio-buffet-chief: >-
+      Ativos aprovados e registro formal de vetos auditados em forensic_audit_json. Consolide risco de Euler/CVaR, Teste de Sangue e publique o Site HTML, Markdown e XLSX para revisao HITL.
