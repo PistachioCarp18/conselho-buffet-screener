@@ -23,3 +23,5 @@ data/raw/cache/
 Thumbs.db
 .vscode/
 .idea/
+
+.vercel
